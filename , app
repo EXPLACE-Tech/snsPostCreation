@@ -1,0 +1,62 @@
+warning: in the working copy of '.gitignore', CRLF will be replaced by LF the next time Git touches it
+[1mdiff --git a/.devcontainer/devcontainer.json b/.devcontainer/devcontainer.json[m
+[1mdeleted file mode 100644[m
+[1mindex bc21196..0000000[m
+[1m--- a/.devcontainer/devcontainer.json[m
+[1m+++ /dev/null[m
+[36m@@ -1,13 +0,0 @@[m
+[31m-{[m
+[31m-  "name": "app-dev",[m
+[31m-  "image": "mcr.microsoft.com/devcontainers/javascript-node:20",[m
+[31m-  "features": {},[m
+[31m-  "postCreateCommand": "npm ci || npm install",[m
+[31m-  "customizations": {[m
+[31m-    "vscode": {[m
+[31m-      "settings": {[m
+[31m-        "terminal.integrated.defaultProfile.linux": "bash"[m
+[31m-      }[m
+[31m-    }[m
+[31m-  }[m
+[31m-}[m
+\ No newline at end of file[m
+[1mdiff --git a/.gitignore b/.gitignore[m
+[1mindex ea7da89..2682e55 100644[m
+[1m--- a/.gitignore[m
+[1m+++ b/.gitignore[m
+[36m@@ -2,6 +2,7 @@[m
+ .DS_Store[m
+ Thumbs.db[m
+ *.swp[m
+[32m+[m[32m.vscode/settings.json[m
+ [m
+ # Node[m
+ node_modules/[m
+[36m@@ -27,4 +28,25 @@[m [mlogs/[m
+ coverage/[m
+ [m
+ # Docker / Devcontainer runtime stuff[m
+[31m-.devcontainer/.cache/[m
+\ No newline at end of file[m
+[32m+[m[32m.devcontainer/.cache/[m
+[32m+[m
+[32m+[m[32m# Python[m
+[32m+[m[32m__pycache__/[m
+[32m+[m[32m*.py[cod][m
+[32m+[m[32m*.pyo[m
+[32m+[m[32m*.pyd[m
+[32m+[m[32m.Python[m
+[32m+[m[32m.venv/[m
+[32m+[m[32mvenv/[m
+[32m+[m[32m*.egg-info/[m
+[32m+[m[32m.eggs/[m
+[32m+[m[32m.mypy_cache/[m
+[32m+[m[32m.ruff_cache/[m
+[32m+[m[32m.pytest_cache/[m
+[32m+[m
+[32m+[m[32m# SQLite[m
+[32m+[m[32m*.db[m
+[32m+[m[32m*.sqlite3[m
+[32m+[m
+[32m+[m[32m# uv[m
+[32m+[m[32m.uv/[m
+\ No newline at end of file[m

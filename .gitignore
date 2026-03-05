@@ -2,6 +2,7 @@
 .DS_Store
 Thumbs.db
 *.swp
+.vscode/settings.json
 
 # Node
 node_modules/
@@ -26,5 +27,23 @@ logs/
 # Coverage
 coverage/
 
-# Docker / Devcontainer runtime stuff
-.devcontainer/.cache/
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+*.egg-info/
+.eggs/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+
+# SQLite
+*.db
+*.sqlite3
+
+# uv
+.uv/
