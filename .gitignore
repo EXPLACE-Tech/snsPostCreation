@@ -41,9 +41,10 @@ venv/
 .ruff_cache/
 .pytest_cache/
 
-# SQLite
+# SQLite / Data
 *.db
 *.sqlite3
+.data/
 
 # uv
 .uv/
